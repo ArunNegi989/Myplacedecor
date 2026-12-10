@@ -2,19 +2,19 @@ import { IMG, img } from "./images";
 
 export const SITE = {
   name: "MyplaceDecor",
-  phone: "+91 96272 64525",
-  phoneHref: "tel:+919627264525",
-  address: "Opposite AIPL Lake City, Gurugram, India",
+  phone: "+91 78277 07595",
+  phoneHref: "tel:+917827707595",
+  address: "Shop No. 2, 1st Floor, Dwarka Expressway, Near Indiabulls Enigma, Ward 30, Vishnu Garden, Rajendra Park, Sector 105, Gurugram, Haryana",
   hours: "Open 24/7",
   rating: "4.9",
   reviewCount: 545,
   /** WhatsApp destination for all enquiries: country code + number, no "+" or spaces. */
-  whatsapp: "919627264525",
-  whatsappDisplay: "+91 84768 98395",
+  whatsapp: "917827707595",
+  whatsappDisplay: "+91 78277 07595",
   /** TODO: add the studio email. The email row stays hidden on /contact while this is empty. */
   email: "",
   /** What Google Maps searches for on /contact (embed + "Get Directions"). */
-  mapQuery: "Acumen Interiors, Opposite AIPL Lake City, Gurugram, India",
+  mapQuery: "Shop No. 2, 1st Floor, Dwarka Expressway, Near Indiabulls Enigma, Ward 30, Vishnu Garden, Rajendra Park, Sector 105, Gurugram, Haryana",
   // Replace with your real links
   googleReviews: "https://www.google.com/maps",
   youtube: "https://www.youtube.com",

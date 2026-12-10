@@ -60,10 +60,10 @@ export default function ContactInfo() {
         })}
       </ul>
 
-      <div className={s.follow}>
+      {/* <div className={s.follow}>
         <span>Follow our work</span>
         <SocialIcons className={s.social} />
-      </div>
+      </div> */}
     </div>
   );
 }
