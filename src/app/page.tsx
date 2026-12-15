@@ -6,6 +6,7 @@ import ProjectsSection from "@/components/home/ProjectsSection";
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import WhyChooseSection from "@/components/home/WhyChooseSection";
 import CTASection from "@/components/home/CTASection";
+import PromiseSection from "@/components/services/PromiseSection";
 
 export default function HomePage() {
   return (
@@ -15,8 +16,10 @@ export default function HomePage() {
       <ServicesSection />
       <ProjectsSection />
       <VideosSection />
+      <PromiseSection />
       <TestimonialsSection />
       <WhyChooseSection />
+      
       <CTASection />
     </>
   );

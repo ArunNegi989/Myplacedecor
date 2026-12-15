@@ -25,18 +25,18 @@ export default function TestimonialsSection() {
               Trusted by homeowners <em>across Gurugram.</em>
             </span>
           }
-          action={
-            <a href={SITE.googleReviews} target="_blank" rel="noopener noreferrer" className={s.score}>
-              <strong>{SITE.rating}</strong>
-              <span>
-                <Stars />
-                <small>{SITE.reviewCount} reviews on Google</small>
-              </span>
-              <i>
-                <ArrowUpRight size={16} />
-              </i>
-            </a>
-          }
+          // action={
+          //   <a href={SITE.googleReviews} target="_blank" rel="noopener noreferrer" className={s.score}>
+          //     <strong>{SITE.rating}</strong>
+          //     <span>
+          //       <Stars />
+          //       <small>{SITE.reviewCount} reviews on Google</small>
+          //     </span>
+          //     <i>
+          //       <ArrowUpRight size={16} />
+          //     </i>
+          //   </a>
+          // }
         />
 
         <ul className={s.masonry}>
@@ -64,7 +64,7 @@ export default function TestimonialsSection() {
 
         <RevealAnimation className={s.foot}>
           <Button href={SITE.googleReviews} variant="light">
-            Read All {SITE.reviewCount} Reviews on Google
+            Read All Reviews on Google
           </Button>
         </RevealAnimation>
       </Container>

@@ -16,7 +16,7 @@ export const SITE = {
   /** What Google Maps searches for on /contact (embed + "Get Directions"). */
   mapQuery: "MyPlace Decor, Shop No.2, 1st Floor, Dwarka Expy, near Indiabulls Enigma, Ward 30, Vishnu Garden, Rajendra Park, Sector 105, Gurugram, Pawala Khasrupur, Haryana 122002",
   // Replace with your real links
-  googleReviews: "https://www.google.com/maps",
+  googleReviews: "https://share.google/AUUVHqjyoRcKOeFoA",
   youtube: "https://www.youtube.com",
   /**
    * TODO: paste your real profile URLs. Empty entries are hidden everywhere
@@ -163,8 +163,8 @@ export const REVIEWS = [
 
 export const WHY_POINTS = [
   "Personalized Design Solutions",
-  "Quality Craftsmanship",
-  "Transparent Process",
+  "7 YEARS OF WARRANTY",
+  "COMPLIMENTARY DESIGN SERVICES",
   "On-Time Delivery",
   "End-to-End Execution",
   "After-Sales Support",

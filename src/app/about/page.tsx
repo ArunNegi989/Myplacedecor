@@ -23,16 +23,14 @@ const IMG = {
   hero: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80",
   heroSmall:
     "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=600&q=80",
-  /* Placeholder portrait: Prince Hooda ki asli photo ka link yahan daal dena */
-  founder:
-    "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=1000&q=80",
+  founder: "/assets/images/founder.webp",
   whoA: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
   whoB: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=80",
   cta: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80",
-  t1: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80",
-  t2: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80",
-  t3: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80",
-  t4: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80",
+  t1: "/assets/images/cofounder.webp",
+  t2: "/assets/images/headofdesign.webp",
+  t3: "/assets/images/projectmanager.webp",
+  t4: "/assets/images/siteexecutive.webp",
 };
 
 /* ───────────── DATA ───────────── */
@@ -62,7 +60,7 @@ const steps = [
 /* Naam aur photos placeholder hain, apni team ke hisaab se badal lena */
 const team = [
   {
-    name: "Aarav Malhotra",
+    name: "Sudhanshu Ranjan",
     role: "Co-Founder",
     tag: "Creative Direction",
     text: "Shapes the design language of every project and leads the studio alongside the founder.",
@@ -70,10 +68,10 @@ const team = [
     featured: true,
   },
   {
-    name: "Riya Kapoor",
+    name: "Diya Khan",
     role: "Head of Design",
     tag: "Design Studio",
-    text: "Turns briefs into layouts, 3D views and material palettes that clients can feel.",
+    text: "Designing dreams, crafting details, creating timeless impressions.",
     img: IMG.t2,
     featured: false,
   },
@@ -86,7 +84,7 @@ const team = [
     featured: false,
   },
   {
-    name: "Neha Sharma",
+    name: "Shreyansh Dixit",
     role: "Site Execution Head",
     tag: "On-site Quality",
     text: "Supervises carpentry, finishing and installation to match the drawing, to the millimetre.",
@@ -165,24 +163,19 @@ export default function AboutUs() {
               <span className={styles.eyebrowLine} />
             </div>
 
-            <h2 className={styles.founderName}>Prince Hooda</h2>
+            <h2 className={styles.founderName}>Ram Avtar Sharma</h2>
             <p className={styles.founderRole}>Founder &amp; CEO, MyplaceDecor</p>
 
             <blockquote className={styles.pullQuote}>
               <Quote size={34} className={styles.quoteIcon} />
-              I believe a beautiful space should do more than look good. It should feel like it
-              belongs to the people who live in it.
+              Every space has a story. Our vision is to bring it to life with purpose and perfection.
             </blockquote>
 
             <p className={styles.para}>
-              Prince Hooda leads the vision behind MyplaceDecor with a simple belief: great
-              design is not about trends, it&apos;s about people.
+             With decades of experience in construction and real estate, he brings expertise in architectural planning, project execution, and construction management.
             </p>
             <p className={styles.para}>
-              For him, every project is a story waiting to be told. He and his team listen,
-              understand and translate ideas into spaces that are functional, aesthetic and
-              timeless. From homes to workplaces, his commitment remains the same: thoughtful
-              design, honest process and flawless execution.
+             As Founder & Managing Director, he leads the company with a vision to blend construction excellence with contemporary interior design, creating spaces that reflect functionality, aesthetics, innovation, and superior craftsmanship while ensuring quality and precision in every project.
             </p>
 
             <ul className={styles.valuesStrip}>

@@ -122,7 +122,7 @@ export default function HeroSection() {
               </Button>
             </motion.div>
 
-            <motion.div
+            {/* <motion.div
               className={s.proof}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -147,7 +147,7 @@ export default function HeroSection() {
                   years of design
                 </span>
               )}
-            </motion.div>
+            </motion.div> */}
           </div>
 
           {/* ---------- visual: video, with the slideshow as fallback ---------- */}
