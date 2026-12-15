@@ -8,6 +8,7 @@ import Header from "@/components/common/Header";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
 import RouteScrollReset from "@/components/common/RouteScrollReset";
+import PopupForm from "@/components/common/PopupForm";
 
 export const metadata: Metadata = {
   title: "MyplaceDecor | Premium Interior Design & Turnkey Interiors in Gurugram",
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <RouteScrollReset />
           <Footer />
           <WhatsAppButton />
+          <PopupForm />
         </EnquiryProvider>
       </body>
     </html>

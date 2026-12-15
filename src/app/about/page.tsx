@@ -305,10 +305,9 @@ export default function AboutUs() {
       <section className={styles.container}>
         <div className={styles.cta}>
           <div className={styles.ctaBody}>
-            <h2 className={styles.ctaTitle}>Let&apos;s create a space you&apos;ll love to live in.</h2>
+            <h2 className={styles.ctaTitle}>Your Dream Space Begins&apos;with a Vision.</h2>
             <p className={styles.ctaText}>
-              Tell us about your space, your style and your vision. We&apos;ll help you turn it
-              into something extraordinary.
+              Share your ideas, lifestyle, and aspirations with us. We'll transform them into thoughtfully designed spaces that inspire, impress, and feel truly yours.
             </p>
             <div className={styles.ctaBtns}>
               <Button href="/contact/" className={styles.btnLight}>

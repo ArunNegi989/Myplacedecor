@@ -8,13 +8,13 @@ type Row = { icon: ReactNode; label: string; value: string; href?: string; exter
 
 const ROWS: Row[] = [
   { icon: <Phone size={18} />, label: "Call us", value: SITE.phone, href: SITE.phoneHref },
-  {
-    icon: <span className={s.infoWa}>{SOCIAL_ICONS.whatsapp}</span>,
-    label: "WhatsApp",
-    value: SITE.whatsappDisplay,
-    href: whatsappLink(),
-    external: true,
-  },
+  // {
+  //   icon: <span className={s.infoWa}>{SOCIAL_ICONS.whatsapp}</span>,
+  //   label: "WhatsApp",
+  //   value: SITE.whatsappDisplay,
+  //   href: whatsappLink(),
+  //   external: true,
+  // },
   // hidden until SITE.email is filled in
   ...(SITE.email ? [{ icon: <Mail size={18} />, label: "Email", value: SITE.email, href: `mailto:${SITE.email}` }] : []),
   { icon: <MapPin size={18} />, label: "Studio", value: SITE.address },

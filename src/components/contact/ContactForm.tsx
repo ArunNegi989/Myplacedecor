@@ -47,8 +47,9 @@ function validate(v: Values): Errors {
     e.phone = "Enter a valid phone number, e.g. 98765 43210 or +91 98765 43210.";
   else if (digits.length === 10 && !/^[6-9]/.test(digits)) e.phone = "Indian mobile numbers start with 6, 7, 8 or 9.";
 
-  if (!v.email.trim()) e.email = "Please enter your email address.";
-  else if (!EMAIL_RE.test(v.email.trim())) e.email = "Enter a valid email address, e.g. name@example.com.";
+  // Email is optional: only validate the format if something was typed.
+  if (v.email.trim() && !EMAIL_RE.test(v.email.trim()))
+    e.email = "Enter a valid email address, e.g. name@example.com.";
 
   if (v.message.trim().length < 10) e.message = "Tell us a little about your project (at least 10 characters).";
   return e;
@@ -260,7 +261,7 @@ export default function ContactForm() {
 
             <div className={s.field}>
               <label htmlFor="cf-email">
-                Email Address <span className={s.req} aria-hidden>*</span>
+                Email Address <span className={s.opt}>(optional)</span>
               </label>
               <input
                 {...fieldProps("email")}
@@ -268,7 +269,6 @@ export default function ContactForm() {
                 inputMode="email"
                 autoComplete="email"
                 placeholder="name@example.com"
-                required
               />
               {errorText("email")}
             </div>

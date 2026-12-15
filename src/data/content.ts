@@ -4,7 +4,7 @@ export const SITE = {
   name: "MyplaceDecor",
   phone: "+91 78277 07595",
   phoneHref: "tel:+917827707595",
-  address: "Shop No. 2, 1st Floor, Dwarka Expressway, Near Indiabulls Enigma, Ward 30, Vishnu Garden, Rajendra Park, Sector 105, Gurugram, Haryana",
+  address: "MyPlace Decor, Shop No.2, 1st Floor, Dwarka Expy, near Indiabulls Enigma, Ward 30, Vishnu Garden, Rajendra Park, Sector 105, Gurugram, Pawala Khasrupur, Haryana 122002",
   hours: "Open 24/7",
   rating: "4.9",
   reviewCount: 545,
@@ -14,7 +14,7 @@ export const SITE = {
   /** TODO: add the studio email. The email row stays hidden on /contact while this is empty. */
   email: "",
   /** What Google Maps searches for on /contact (embed + "Get Directions"). */
-  mapQuery: "Shop No. 2, 1st Floor, Dwarka Expressway, Near Indiabulls Enigma, Ward 30, Vishnu Garden, Rajendra Park, Sector 105, Gurugram, Haryana",
+  mapQuery: "MyPlace Decor, Shop No.2, 1st Floor, Dwarka Expy, near Indiabulls Enigma, Ward 30, Vishnu Garden, Rajendra Park, Sector 105, Gurugram, Pawala Khasrupur, Haryana 122002",
   // Replace with your real links
   googleReviews: "https://www.google.com/maps",
   youtube: "https://www.youtube.com",
@@ -23,7 +23,7 @@ export const SITE = {
    * (footer + contact page) so no icon points at an unrelated page.
    */
   social: {
-    instagram: "",
+    instagram: "https://www.instagram.com/myplacedecor7?knvt=MXF6Y2pvOTc4OTdqaA%3D%3D&utm_source=qr",
     facebook: "",
     pinterest: "",
     linkedin: "",
@@ -203,7 +203,7 @@ export const SERVICE_DETAILS: Record<string, { points: string[] }> = {
 
 export const PROCESS_STEPS = [
   { title: "Consultation", desc: "We listen to your needs, lifestyle, budget and timeline." },
-  { title: "Concept & 3D", desc: "Layouts, mood boards and realistic 3D views of your space." },
+  { title: "Designing", desc: "Layouts, mood boards and realistic 3D views of your space." },
   { title: "Execution", desc: "Skilled site teams build to the approved design, on schedule." },
   { title: "Handover", desc: "Final styling, quality checks and after-sales support." },
 ] as const;
