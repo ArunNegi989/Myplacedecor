@@ -73,8 +73,8 @@ export default function Footer() {
         <div className={s.bottom}>
           <p>© 2026 {SITE.name}. All Rights Reserved.</p>
           <div>
-            <Link href="/contact/">Privacy Policy</Link>
-            <Link href="/contact/">Terms &amp; Conditions</Link>
+            <Link href="/privacy-policy">Privacy Policy</Link>
+            <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
           </div>
         </div>
       </Container>

@@ -76,7 +76,7 @@ const team = [
     featured: false,
   },
   {
-    name: "Karan Mehta",
+    name: "Manoj Sharma",
     role: "Project Manager",
     tag: "Planning & Timelines",
     text: "Keeps budgets, vendors and schedules aligned so handover happens on the promised date.",
@@ -139,7 +139,7 @@ export default function AboutUs() {
             <span className={styles.frame} />
             <img
               src={IMG.founder}
-              alt="Prince Hooda, Founder & CEO"
+              alt="Ram Avtar Sharma, Founder & CEO"
               className={styles.founderImg}
             />
             <span className={styles.expPill}>
@@ -150,7 +150,7 @@ export default function AboutUs() {
               <p className={styles.mottoText}>
                 Design with intention. Craft with precision. Create spaces that last.
               </p>
-              <span className={styles.signature}>Prince Hooda</span>
+              <span className={styles.signature}>Ram Avtar Sharma</span>
               <span className={styles.signRole}>Founder &amp; CEO</span>
             </div>
           </div>

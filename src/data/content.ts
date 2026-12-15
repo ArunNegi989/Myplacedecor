@@ -163,8 +163,8 @@ export const REVIEWS = [
 
 export const WHY_POINTS = [
   "Personalized Design Solutions",
-  "7 YEARS OF WARRANTY",
-  "COMPLIMENTARY DESIGN SERVICES",
+  "7 Years of Warranty",
+  "Complimentary Design Services",
   "On-Time Delivery",
   "End-to-End Execution",
   "After-Sales Support",
