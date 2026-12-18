@@ -1,0 +1,6 @@
+
+[[redirects]]
+  from = "https://myplacedecore.netlify.app/*"
+  to = "https://myplacedecor.com/:splat"
+  status = 301
+  force = true
