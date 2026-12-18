@@ -207,13 +207,14 @@
   height: 17px;
 }
 
+/* bottom padding reduced: the credit row below now carries the safe-area padding */
 .bottom {
   position: relative;
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
   margin-top: clamp(40px, 6vw, 72px);
-  padding: 1.5rem 0 calc(1.5rem + env(safe-area-inset-bottom));
+  padding: 1.5rem 0 0.8rem;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   font-size: 0.8rem;
 }
@@ -239,6 +240,52 @@
 @media (hover: hover) and (pointer: fine) {
   .bottom a:hover {
     color: var(--gold-light);
+  }
+}
+
+/* ---------- developer credit ---------- */
+.credit {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0 0 calc(1.5rem + env(safe-area-inset-bottom));
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.55);
+  text-align: center;
+}
+
+.credit a {
+  color: var(--gold-light);
+  font-weight: 600;
+  transition: color var(--t-fast);
+}
+
+.credit a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .credit a:hover {
+    color: var(--gold);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.creditDivider {
+  width: 1px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+@media (max-width: 575px) {
+  .creditDivider {
+    display: none;
   }
 }
 

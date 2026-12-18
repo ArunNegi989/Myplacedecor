@@ -8,6 +8,8 @@ import RevealAnimation from "@/components/animations/RevealAnimation";
 import { FOOTER_LINKS, SITE } from "@/data/content";
 import s from "@/styles/components/Footer.module.css";
 
+const PORTFOLIO_URL = "https://www.buildwitharun.website/";
+
 export default function Footer() {
   return (
     <footer className={s.footer}>
@@ -77,6 +79,22 @@ export default function Footer() {
             <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
           </div>
         </div>
+
+        <p className={s.credit}>
+          <span>
+            Designed &amp; Developed by{" "}
+            <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">
+              Arun Negi
+            </a>
+          </span>
+          <span className={s.creditDivider} aria-hidden />
+          <span>
+            Maintained by{" "}
+            <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">
+              Arun Negi
+            </a>
+          </span>
+        </p>
       </Container>
       <ScrollToTop />
     </footer>
